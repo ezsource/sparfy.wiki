@@ -1,0 +1,1 @@
+Copyright EZSOURCE! 2020, 2021, 2022 Sparfy offical source code and wiki
