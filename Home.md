@@ -9,9 +9,9 @@ First install node.js ;)
 
 1. Download source code
 2. Open the downloaded folder in terminal
-3. Do `npm i`
+3. Make `npm i`
 4. Change your discord bot token in `config.json`
-4. Then `node .`
+4. Then make`node .`
 5. Enjoy!
 
 
